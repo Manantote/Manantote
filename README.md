@@ -1,44 +1,34 @@
-<div align="center">
+<img width="100%" src="./midnight.svg" alt="Manan Tote — Engineering Student | Developer">
 
-<img src="./banner.svg" alt="Manan Tote — Engineering Student | Developer" width="100%">
+<p align="center"><a href="https://linkedin.com/in/manantote2014/">LinkedIn</a>　·　<a href="https://github.com/Manantote/manan-tote-portfolio">Portfolio</a>　·　<a href="https://instagram.com/allabout.manan/">Instagram</a></p>
 
-[LinkedIn](https://linkedin.com/in/manantote2014/) · [Portfolio repository](https://github.com/Manantote/manan-tote-portfolio) · [GitHub projects](https://github.com/Manantote?tab=repositories)
+I'm **Manan**, a computer engineering student learning Python. I write code, edit videos and create graphics for my content.
 
-</div>
+<table width="100%">
+<tr><td width="50%" valign="top">
 
-## About me
+**Code**
 
-I'm Manan, a computer engineering student who enjoys turning ideas into working software. I explore software development, AI and machine learning through hands-on projects. I also enjoy video editing and graphic design.
+<img src="https://skillicons.dev/icons?i=py,cpp,git,linux,react,ts&amp;perline=3" width="165" alt="Python, C++, Git, Linux, React and TypeScript">
 
-- **Currently building:** EndoSense AI with my team.
-- **Exploring:** data analytics, machine learning and software engineering.
-- **Approach:** learn, experiment, iterate, and document what works.
+I practice programming in Python and C++ and build web interfaces with React and TypeScript.
 
-## Featured project
+</td><td width="50%" valign="top">
 
-<img src="./endosense.svg" alt="EndoSense AI — academic prototype in development" width="100%">
+**Editing &amp; design**
 
-An academic prototype for menstrual and symptom tracking, with an experimental research component. The project is in development and is not a diagnostic tool. **Private team repository.**
+<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai&amp;perline=2" width="106" alt="After Effects, Premiere Pro, Photoshop and Illustrator">
 
-### Explore my public work
+I use After Effects, Premiere Pro, Photoshop, Illustrator and Canva. I'm also familiar with CapCut’s interface.
 
-- [SkillSwap Platform](https://github.com/Manantote/SkillSwap-Platform) — a web platform for exchanging skills instead of money.
-- [Personal portfolio](https://github.com/Manantote/manan-tote-portfolio) — portfolio website repository.
+</td></tr></table>
 
-## Tools & technologies
+### Selected work
 
-<img src="./stack.svg" alt="C++, Python, Git, Linux, React, TypeScript" width="100%">
+[**SkillSwap ↗**](https://github.com/Manantote/SkillSwap-Platform)　 A web app where people trade skills instead of money.
 
-These are technologies I'm learning or using in my coursework and projects.
+[**Portfolio ↗**](https://github.com/Manantote/manan-tote-portfolio)　 My personal website and its source code.
 
-## GitHub activity
+**EndoSense AI**　 A private team project for tracking menstrual cycles and symptoms.
 
-<img src="./activity.svg" alt="Recent public GitHub activity and repository statistics" width="100%">
-
-[Explore my repositories ↗](https://github.com/Manantote?tab=repositories)
-
-<div align="center">
-
-`Always learning. Always building.`
-
-</div>
+<img width="100%" src="./activity.svg" alt="Public GitHub activity over the last 28 days">
