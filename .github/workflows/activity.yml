@@ -1,0 +1,47 @@
+name: Refresh public activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * 1'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate and save public activity card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, urllib.request
+          from datetime import datetime, timezone, timedelta
+          from collections import Counter
+          API = 'https://api.github.com'
+          REPO = 'Manantote/Manantote'
+          def api(path, data=None, auth=False):
+              headers = {'Accept':'application/vnd.github+json','User-Agent':'Manantote-profile-card'}
+              if auth: headers['Authorization'] = 'Bearer '+os.environ['GH_TOKEN']
+              request = urllib.request.Request(API+path, headers=headers, data=json.dumps(data).encode() if data is not None else None, method='PUT' if data is not None else 'GET')
+              with urllib.request.urlopen(request, timeout=30) as response: return json.load(response)
+          user = api('/users/Manantote')
+          events = api('/users/Manantote/events/public?per_page=100')
+          today = datetime.now(timezone.utc).date()
+          days = [today-timedelta(days=27-i) for i in range(28)]
+          counts = Counter(e['created_at'][:10] for e in events if e['repo']['name'].lower() != REPO.lower())
+          values = [counts[d.isoformat()] for d in days]
+          peak = max(1, max(values))
+          bars = ''.join(f'<rect x="{41+i*31}" y="{204-max(3,v/peak*69):.1f}" width="19" height="{max(3,v/peak*69):.1f}" rx="3" fill="{("#38bdf8" if v else "#133658")}"><title>{d.isoformat()}: {v} public events</title></rect>' for i,(d,v) in enumerate(zip(days,values)))
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 265" role="img"><title>Public GitHub activity over the last 28 days</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061121"/><stop offset="1" stop-color="#081c32"/></linearGradient></defs><rect width="960" height="265" rx="14" fill="url(#bg)"/><rect x=".5" y=".5" width="959" height="264" rx="14" fill="none" stroke="#2563ab"/><g font-family="monospace"><text x="36" y="37" fill="#7dd3fc" font-size="14" letter-spacing="3">PUBLIC GITHUB ACTIVITY</text><text x="36" y="82" fill="#e1f8ff" font-size="31" font-weight="bold">{user['public_repos']}</text><text x="36" y="104" fill="#9bccea" font-size="13">PUBLIC REPOSITORIES</text><text x="340" y="82" fill="#e1f8ff" font-size="31" font-weight="bold">{user['followers']}</text><text x="340" y="104" fill="#9bccea" font-size="13">FOLLOWERS</text><text x="630" y="82" fill="#e1f8ff" font-size="31" font-weight="bold">{sum(values)}</text><text x="630" y="104" fill="#9bccea" font-size="13">RECENT PUBLIC EVENTS</text><path d="M40 205H920" stroke="#2563ab"/>{bars}<text x="41" y="225" fill="#9bccea" font-size="12">{days[0].isoformat()}</text><text x="919" y="225" text-anchor="end" fill="#9bccea" font-size="12">{today.isoformat()}</text><text x="41" y="247" fill="#7dd3fc" font-size="11">Latest 100 public events; profile repo excluded from events. Not a full contribution count.</text></g><rect x="41" y="130" width="2" height="75" fill="#dbeafe" opacity=".5"><animate attributeName="x" values="41;910;41" dur="14s" repeatCount="indefinite"/></rect></svg>'''
+          path = '/repos/'+REPO+'/contents/activity.svg'
+          old = api(path, auth=True)
+          if base64.b64decode(old['content']).decode() != svg:
+              api(path, {'message':'Refresh public activity card','content':base64.b64encode(svg.encode()).decode(),'sha':old['sha'],'branch':'main'}, auth=True)
+          PY
