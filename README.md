@@ -1,6 +1,6 @@
 <img width="100%" src="./midnight.svg" alt="Manan Tote — Engineering Student | Developer">
 
-<p align="center"><a href="https://linkedin.com/in/manantote2014/">LinkedIn</a>　·　<a href="https://github.com/Manantote/manan-tote-portfolio">Portfolio</a>　·　<a href="https://instagram.com/allabout.manan/">Instagram</a></p>
+<p align="center"><a href="https://linkedin.com/in/manantote2014/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"></a>　<a href="https://manantote-portfolio.netlify.app/" title="Portfolio"><img src="https://skillicons.dev/icons?i=netlify" width="42" alt="Portfolio"></a>　<a href="https://instagram.com/allabout.manan/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"></a></p>
 
 I'm **Manan**, a computer engineering student learning Python. I write code, edit videos and create graphics for my content.
 
@@ -9,9 +9,9 @@ I'm **Manan**, a computer engineering student learning Python. I write code, edi
 
 **Code**
 
-<img src="https://skillicons.dev/icons?i=py,cpp,git,linux,react,ts&amp;perline=3" width="165" alt="Python, C++, Git, Linux, React and TypeScript">
+<img src="https://skillicons.dev/icons?i=py,cpp,java,html,css,js,react,ts,git&amp;perline=3" width="165" alt="Python, C++, Java, HTML, CSS, JavaScript, React, TypeScript and Git">
 
-Python &amp; C++ practice · React interfaces
+Learning Python · C++ · Java basics · React interfaces
 
 </td><td width="50%" valign="top">
 
@@ -27,8 +27,13 @@ Adobe tools &amp; Canva · Familiar with CapCut’s UI
 
 [**SkillSwap ↗**](https://github.com/Manantote/SkillSwap-Platform)　 A web app where people trade skills instead of money.
 
-[**Portfolio ↗**](https://github.com/Manantote/manan-tote-portfolio)　 Source code for my personal site.
+[**Portfolio ↗**](https://manantote-portfolio.netlify.app/)　 [Web projects](https://manantote-portfolio.netlify.app/#projects) · [Video showreel](https://manantote-portfolio.netlify.app/#showreel)
 
 **EndoSense AI**　 A private team project for tracking menstrual cycles and symptoms.
+
+### Internships
+
+**ProAzure Software Solution** · Mobile app development  
+**DD Digital Solution** · Video editing & graphic design
 
 <img width="100%" src="./activity.svg" alt="Public GitHub activity over the last 28 days">
