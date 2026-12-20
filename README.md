@@ -1,6 +1,6 @@
 <img width="100%" src="./midnight.svg" alt="Manan Tote — Engineering Student | Developer">
 
-<p align="center"><a href="https://linkedin.com/in/manantote2014/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"></a>　<a href="https://manantote-portfolio.netlify.app/" title="Portfolio"><img src="https://skillicons.dev/icons?i=netlify" width="42" alt="Portfolio"></a>　<a href="https://instagram.com/allabout.manan/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/manantote/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"></a>　<a href="https://manantote-portfolio.netlify.app/" title="Portfolio"><img src="https://skillicons.dev/icons?i=netlify" width="42" alt="Portfolio"></a>　<a href="https://instagram.com/allabout.manan/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"></a></p>
 
 I'm **Manan**, a computer engineering student learning Python. I write code, edit videos and create graphics for my content.
 
