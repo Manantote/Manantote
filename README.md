@@ -11,7 +11,7 @@ I'm **Manan**, a computer engineering student learning Python. I write code, edi
 
 <img src="https://skillicons.dev/icons?i=py,cpp,git,linux,react,ts&amp;perline=3" width="165" alt="Python, C++, Git, Linux, React and TypeScript">
 
-I practice programming in Python and C++ and build web interfaces with React and TypeScript.
+Python &amp; C++ practice · React interfaces
 
 </td><td width="50%" valign="top">
 
@@ -19,7 +19,7 @@ I practice programming in Python and C++ and build web interfaces with React and
 
 <img src="https://skillicons.dev/icons?i=ae,pr,ps,ai&amp;perline=2" width="106" alt="After Effects, Premiere Pro, Photoshop and Illustrator">
 
-I use After Effects, Premiere Pro, Photoshop, Illustrator and Canva. I'm also familiar with CapCut’s interface.
+Adobe tools &amp; Canva · Familiar with CapCut’s UI
 
 </td></tr></table>
 
@@ -27,7 +27,7 @@ I use After Effects, Premiere Pro, Photoshop, Illustrator and Canva. I'm also fa
 
 [**SkillSwap ↗**](https://github.com/Manantote/SkillSwap-Platform)　 A web app where people trade skills instead of money.
 
-[**Portfolio ↗**](https://github.com/Manantote/manan-tote-portfolio)　 My personal website and its source code.
+[**Portfolio ↗**](https://github.com/Manantote/manan-tote-portfolio)　 Source code for my personal site.
 
 **EndoSense AI**　 A private team project for tracking menstrual cycles and symptoms.
 
